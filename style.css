@@ -1,0 +1,71 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #faf8f5; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #1e1e1e; color: #fff; }
+nav button { background: none; border: none; color: #ccc; font-size: 1rem; margin-left: 1rem; cursor: pointer; padding-bottom: 4px; }
+nav button.active { color: #fff; border-bottom: 2px solid #e07a5f; }
+main { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+.menu-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.menu-card { background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.card-header { display: flex; justify-content: space-between; font-weight: bold; }
+form { display: grid; gap: 0.75rem; max-width: 350px; margin-top: 1rem; }
+input, button[type="submit"], #cta-menu { padding: 0.6rem; border-radius: 4px; border: 1px solid #ccc; }
+button[type="submit"], #cta-menu { background: #e07a5f; color: #fff; border: none; cursor: pointer; font-weight: bold; }
+
+.form-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+  }
+  
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    background: #1f2421;
+    color: #fff;
+    border: none;
+    padding: 0.85rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+  
+  .submit-btn:hover {
+    background: #343d37;
+  }
+  
+  .confirmation {
+    margin-top: 1.25rem;
+    padding: 1rem;
+    background: #e6f4ea;
+    border-left: 4px solid #1e8e3e;
+    border-radius: 4px;
+  }
+  
+  .error {
+    color: #d93025;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  
